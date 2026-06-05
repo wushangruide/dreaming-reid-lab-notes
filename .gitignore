@@ -1,0 +1,17 @@
+# Local clutter
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+*.key
+
+# Large experiment artifacts
+*.pth
+*.pth.tar
+*.pt
+*.onnx
+result_memory/
+model_zoo/
+datasets/
+data/
